@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+# 运行后生成的星表缓存
+catalog_pos.npy
+catalog_mv.npy
+catalog_rgb.npy
+
+# 烘焙产物
+烘焙/
+tiles/
+*.exr
