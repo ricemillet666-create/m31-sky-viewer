@@ -4,6 +4,8 @@
 
 纯 Python + numpy + Pillow，渲染在 CPU 上完成，无 GPU 依赖。
 
+> 本仓库代码由 **AI 生成**，只经过实际使用验证（能出图、能烘焙），未做正式的工程级测试与审计。许可见文末「许可」。
+
 ## 特性
 
 - **任意机位**：左侧 2D 盘面地图点选 X/Y，高度 z（kpc，±6）用输入框/滑条指定；`yaw` 控制朝向（0° = 正对星系中心）。
@@ -137,6 +139,7 @@ python bake_galaxy_sky.py --face 3072 --eqw 10240 --eqh 5120 --out .   # 旧版�
 | `bake_sky_tiles.py` | 天区块命令行壳（调用 `sky_viewer.bake_tiles`） |
 | `run_viewer.bat` | Windows 双击启动预览器 |
 | `requirements.txt` | Python 依赖 |
+| `LICENSE` | Unlicense（公有领域） |
 
 运行后会在同目录生成：`catalog_pos.npy / catalog_mv.npy / catalog_rgb.npy`（星表缓存）、`烘焙/` 或 `tiles/`（烘焙产物）。这些都在 `.gitignore` 里，不需要提交。
 
@@ -147,3 +150,9 @@ python bake_galaxy_sky.py --face 3072 --eqw 10240 --eqh 5120 --out .   # 旧版�
   - `bake_galaxy_sky.py` 顶部：`H_R / H_Z / R_BULGE / ARM_PITCH / DUST_KAPPA / BULGE_GAIN / OUTPUT_GAIN` 等；
   - `sky_viewer.py` 顶部：`OUTPUT_GAIN`、`BAND_LEVEL`、`BACKGROUND`、`SCAT_K`、`GLOW_SAT`、`FAINT_PER_DEG2` 等；
   - 河外星系目录在 `sky_viewer.galaxy_catalog()` 的 `Galaxy(...)` 行（`az, el, dist, radius, incl, pa, peak`）。
+
+## 许可
+
+- **公有领域（Unlicense）**，全文见 [LICENSE](LICENSE)：不署名、不收费、无任何要求，可自由复制、修改、发布、商用，无需保留任何版权声明。
+- 代码由 **AI 生成**，只经过实际使用验证（能正常预览与烘焙），未经过正式的工程级测试与安全审计。
+- 按「现状」提供，不附带任何明示或暗示的担保，使用风险自负。
